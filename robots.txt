@@ -1,0 +1,9 @@
+# Carrosserie Pro Dynamique — robots.txt
+# ⚠️ Remplacer le domaine ci-dessous par le domaine définitif
+
+User-agent: *
+Allow: /
+Disallow: /form/
+Disallow: /merci.html
+
+Sitemap: https://www.carrosserieprodynamique.ch/sitemap.xml

@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- =====================================================================
+     SEO — un titre et une description UNIQUES par page
+     ⚠️ REMPLACER https://www.carrosserieprodynamique.ch PAR LE VRAI DOMAINE
+        (rechercher / remplacer dans tous les fichiers .html + sitemap.xml)
+     ===================================================================== -->
+<title>Carrosserie Pro Dynamique | Carrosserie et peinture à Fribourg</title>
+<meta name="description" content="Carrosserie, peinture automobile, covering, mécanique, diagnostic et rénovation à Corjolens, près de Fribourg. Agréé toutes assurances. Devis gratuit.">
+<link rel="canonical" href="https://www.carrosserieprodynamique.ch/">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="CH-FR">
+<meta name="geo.placename" content="Corjolens, Avry">
+
+<!-- Open Graph / réseaux sociaux -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:site_name" content="Carrosserie Pro Dynamique">
+<meta property="og:title" content="Carrosserie Pro Dynamique | Carrosserie et peinture à Fribourg">
+<meta property="og:description" content="Carrosserie, peinture automobile, covering, mécanique et rénovation à Corjolens, près de Fribourg. Agréé toutes assurances. Devis gratuit.">
+<meta property="og:url" content="https://www.carrosserieprodynamique.ch/">
+<meta property="og:image" content="https://www.carrosserieprodynamique.ch/assets/img/og-carrosserie-pro-dynamique.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Carrosserie Pro Dynamique | Carrosserie et peinture à Fribourg">
+<meta name="twitter:description" content="Carrosserie, peinture, covering et mécanique à Corjolens, près de Fribourg. Agréé toutes assurances.">
+<meta name="twitter:image" content="https://www.carrosserieprodynamique.ch/assets/img/og-carrosserie-pro-dynamique.jpg">
+
+<!-- Favicons -->
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="assets/img/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0b0c">
+
+<!-- Polices — pour une conformité LPD/RGPD maximale, héberger les fichiers
+     .woff2 sur le serveur (voir README.md, section « Polices ») -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- En-tête mobile : conserver le nom et la baseline à droite du logo. -->
+<style>
+@media (max-width: 900px) {
+  .entete .marque {
+    display: flex !important;
+    align-items: center;
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 9px;
+  }
+
+  .entete .marque__texte {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    line-height: 1;
+  }
+
+  .entete .marque__nom {
+    display: block !important;
+    font-size: clamp(0.72rem, 3.25vw, 0.9rem);
+    line-height: 1.05;
+    white-space: nowrap;
+  }
+
+  .entete .marque__baseline {
+    display: block !important;
+    margin-top: 4px;
+    font-size: clamp(0.52rem, 2.25vw, 0.64rem);
+    line-height: 1.05;
+    white-space: nowrap;
+  }
+
+  .entete .entete__actions {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 360px) {
+  .entete .marque {
+    gap: 7px;
+  }
+
+  .entete .marque__nom {
+    font-size: 0.68rem;
+  }
+
+  .entete .marque__baseline {
+    font-size: 0.49rem;
+  }
+}
+</style>
+
+
+<!-- Affichage mobile : la Lamborghini devient le fond de la section d'accueil. -->
+<style>
+@media (max-width: 900px) {
+  .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: clamp(650px, 100svh, 820px);
+    background-color: #0b0b0c;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image:
+      linear-gradient(180deg, rgba(11, 11, 12, 0.48) 0%, rgba(11, 11, 12, 0.70) 55%, rgba(11, 11, 12, 0.94) 100%),
+      url("assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-1080.webp");
+    background-repeat: no-repeat;
+    background-position: center 38%;
+    background-size: cover;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(11, 11, 12, 0.20), transparent 70%);
+  }
+
+  .hero__grille {
+    display: block !important;
+    min-height: inherit;
+  }
+
+  .hero__texte {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 680px;
+    padding: clamp(74px, 13vh, 120px) 20px 54px;
+  }
+
+  .hero__media {
+    display: none !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    min-height: 720px;
+  }
+
+  .hero::before {
+    background-position: 58% 38%;
+  }
+
+  .hero__texte {
+    padding-inline: 18px;
+  }
+}
+</style>
+<link rel="preload" as="image" fetchpriority="high"
+      href="assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-720.webp"
+      imagesrcset="assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-480.webp 480w,
+                   assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-720.webp 720w,
+                   assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-1080.webp 1080w"
+      imagesizes="(max-width: 900px) 100vw, 50vw">
+
+<!-- =====================================================================
+     DONNÉES STRUCTURÉES (Schema.org) — AutoRepair / LocalBusiness
+     ⚠️ VÉRIFIER LES HORAIRES auprès du client avant la mise en ligne.
+        Ils proviennent de la fiche Google Business publique.
+     ===================================================================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "@id": "https://www.carrosserieprodynamique.ch/#entreprise",
+  "name": "Carrosserie Pro Dynamique",
+  "alternateName": "Carrosserie Pro Dynamique Sàrl",
+  "url": "https://www.carrosserieprodynamique.ch/",
+  "image": "https://www.carrosserieprodynamique.ch/assets/img/og-carrosserie-pro-dynamique.jpg",
+  "logo": "https://www.carrosserieprodynamique.ch/assets/img/logo-carrosserie-pro-dynamique.png",
+  "telephone": "+41783294849",
+  "priceRange": "$$",
+  "currenciesAccepted": "CHF",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "La Maison Rouge 18",
+    "postalCode": "1754",
+    "addressLocality": "Corjolens",
+    "addressRegion": "FR",
+    "addressCountry": "CH"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 46.787374, "longitude": 7.039911 },
+  "areaServed": [
+    { "@type": "City", "name": "Fribourg" },
+    { "@type": "City", "name": "Avry" },
+    { "@type": "City", "name": "Corjolens" },
+    { "@type": "City", "name": "Rosé" },
+    { "@type": "City", "name": "Matran" },
+    { "@type": "City", "name": "Villars-sur-Glâne" }
+  ],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Thursday"], "opens": "07:30", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Thursday"], "opens": "13:30", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "07:30", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:30", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "13:30", "closes": "16:30" }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Prestations",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Réparation de carrosserie" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Peinture automobile" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Covering" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mécanique et diagnostic" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Préparation à l'expertise" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Protection céramique et polish" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Débosselage sans peinture" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Remplacement de pare-brise" } }
+    ]
+  }
+}
+</script>
+</head>
+
+<body>
+<a class="saut-contenu" href="#contenu">Aller au contenu principal</a>
+
+<!-- ===================================================================
+     EN-TÊTE — identique sur toutes les pages.
+     Si vous le modifiez, reportez la modification dans les autres .html
+     =================================================================== -->
+<header class="entete">
+  <div class="conteneur entete__inner">
+    <a class="marque" href="index.html" aria-label="Carrosserie Pro Dynamique, retour à l'accueil">
+      <img class="marque__badge" src="assets/img/logo-carrosserie-pro-dynamique-128.webp" width="54" height="54" alt="" fetchpriority="high">
+      <span class="marque__texte">
+        <span class="marque__nom">Carrosserie Pro <em>Dynamique</em></span>
+        <span class="marque__baseline">Accélérez vers la perfection</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="entete__actions">
+      <a class="btn-tel-entete" href="tel:+41783294849" aria-label="Appeler le 078 329 48 49">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></svg>
+        <span>078 329 48 49</span>
+      </a>
+      <a class="btn btn--rouge" href="devis.html">Demander un devis</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Ouvrir le menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-mobile" id="menu-mobile" aria-label="Navigation mobile">
+  <a href="index.html" aria-current="page">Accueil</a>
+  <a href="services.html">Services</a>
+  <a href="realisations.html">Réalisations</a>
+  <a href="index.html#assurances">Assurances</a>
+  <a href="a-propos.html">À propos</a>
+  <a href="contact.html">Contact</a>
+  <a class="btn btn--rouge" href="devis.html">Demander un devis</a>
+</nav>
+
+<main id="contenu">
+
+  <!-- ================= HERO =================
+       Les photos du slider se modifient dans assets/js/site-data.js (HERO).
+       La 1re image ci-dessous est en dur pour un affichage instantané :
+       si vous changez l'ordre dans site-data.js, changez-la aussi ici. -->
+  <section class="hero">
+    <div class="hero__grille">
+      <div class="hero__texte">
+        <span class="etiquette">Carrosserie · Peinture · Mécanique — Corjolens / Avry</span>
+        <h1>Votre véhicule,<br>entre de bonnes mains.</h1>
+        <p class="hero__sous-titre">Carrosserie, peinture, mécanique et rénovation automobile à Fribourg. Une prise en charge complète, du diagnostic aux dernières finitions.</p>
+        <div class="groupe-btn">
+          <a class="btn btn--rouge" href="devis.html">Demander un devis</a>
+          <a class="btn btn--contour-clair" href="tel:+41783294849">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></svg>
+            Appeler le 078 329 48 49
+          </a>
+        </div>
+        <ul class="hero__atouts">
+          <li>Agréé toutes assurances</li>
+          <li>Paiement possible en 3 fois</li>
+          <li>Devis gratuit</li>
+        </ul>
+      </div>
+
+      <div class="hero__media">
+        <div class="diapo" data-diapo="hero" aria-label="Photographies de l'atelier">
+          <div class="diapo__piste">
+            <div class="diapo__item" data-legende="Atelier — Corjolens">
+              <img src="assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-1080.webp"
+                   srcset="assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-480.webp 480w,
+                           assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-720.webp 720w,
+                           assets/img/lamborghini-huracan-atelier-carrosserie-fribourg-1080.webp 1080w"
+                   sizes="(max-width: 900px) 100vw, 50vw" width="1080" height="1440"
+                   alt="Lamborghini Huracán devant l'atelier Carrosserie Pro Dynamique à Corjolens"
+                   fetchpriority="high" decoding="async">
+            </div>
+          </div>
+        </div>
+        <div class="hero__voile"></div>
+        <p class="hero__legende">Atelier — Corjolens</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BANDEAU DE RÉASSURANCE ================= -->
+  <section class="bandeau" aria-label="Points clés">
+    <div class="conteneur bandeau__inner">
+      <div class="bandeau__item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span><strong>Agréé toutes assurances</strong><span>Sinistres pris en charge</span></span>
+      </div>
+      <div class="bandeau__item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+        <span><strong>Paiement en 3 fois</strong><span>Sur certaines interventions</span></span>
+      </div>
+      <div class="bandeau__item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+        <span><strong>Devis gratuit</strong><span>Réponse rapide</span></span>
+      </div>
+      <a class="bandeau__item" href="https://www.google.com/maps/place/?q=place_id:ChIJ9zVUpdhxjkcRb6w5noRrG_0" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+        <span><strong>4,9 / 5 sur Google</strong><span>17 avis clients</span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= PRESTATIONS =================
+       Les intitulés et descriptions se modifient dans site-data.js (PRESTATIONS) -->
+  <section class="section" id="services" aria-labelledby="titre-services">
+    <div class="conteneur">
+      <div class="entete-section reveal">
+        <span class="etiquette">Prestations</span>
+        <h2 id="titre-services">Un seul atelier, du choc à la finition</h2>
+        <p>Sélectionnez une prestation pour voir le travail correspondant.</p>
+      </div>
+
+      <div class="prestations__grille">
+        <div class="reveal">
+          <!-- Liste générée depuis site-data.js -->
+          <ul class="prestations__liste" data-prestations></ul>
+
+          <div class="prestations__complement">
+            <span class="puce">Protection céramique</span>
+            <span class="puce">Polish complet</span>
+            <span class="puce">Débosselage sans peinture</span>
+            <span class="puce">Remplacement de pare-brise</span>
+          </div>
+
+          <p style="margin-top:30px">
+            <a class="lien-fleche" href="services.html">Voir le détail des prestations
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </p>
+        </div>
+
+        <div class="prestations__visuel reveal" data-prestations-visuel data-delai="1"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RÉALISATIONS =================
+       Pour ajouter une photo : voir assets/js/site-data.js (REALISATIONS) -->
+  <section class="section section--gris" id="realisations" aria-labelledby="titre-realisations">
+    <div class="conteneur">
+      <div class="entete-section reveal">
+        <span class="etiquette">Réalisations</span>
+        <h2 id="titre-realisations">Le travail parle de lui-même</h2>
+        <p>Quelques véhicules passés par l'atelier de Corjolens.</p>
+      </div>
+
+      <div class="galerie galerie--claire reveal" data-galerie>
+        <div class="galerie__filtres" role="group" aria-label="Filtrer les réalisations">
+          <button class="filtre est-active" type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+          <button class="filtre" type="button" data-filtre="carrosserie" aria-pressed="false">Carrosserie</button>
+          <button class="filtre" type="button" data-filtre="peinture" aria-pressed="false">Peinture</button>
+          <button class="filtre" type="button" data-filtre="covering" aria-pressed="false">Covering</button>
+          <button class="filtre" type="button" data-filtre="renovation" aria-pressed="false">Rénovation</button>
+          <button class="filtre" type="button" data-filtre="mecanique" aria-pressed="false">Mécanique</button>
+        </div>
+
+        <div class="galerie__scene">
+          <div class="diapo" aria-label="Galerie des réalisations">
+            <div class="diapo__piste"></div>
+          </div>
+        </div>
+        <p class="galerie__compteur" aria-live="polite"></p>
+      </div>
+
+      <p style="margin-top:26px">
+        <a class="lien-fleche" href="realisations.html">Voir toutes les réalisations
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= ASSURANCES ================= -->
+  <section class="section section--sombre" id="assurances" aria-labelledby="titre-assurances">
+    <div class="conteneur assurances__grille">
+      <div class="reveal">
+        <span class="etiquette">Sinistres</span>
+        <h2 id="titre-assurances">Agréé par toutes les assurances</h2>
+        <p>Après un accident ou un sinistre, Carrosserie Pro Dynamique vous accompagne dans la prise en charge de votre véhicule et dans les démarches avec votre assurance.</p>
+        <p style="margin-top:26px">
+          <a class="btn btn--rouge" href="devis.html?demande=carrosserie">Faire évaluer mon véhicule</a>
+        </p>
+      </div>
+
+      <ol class="etapes reveal" data-delai="1">
+        <li class="etape">
+          <span class="etape__num" aria-hidden="true"></span>
+          <div>
+            <h3>Vous nous contactez</h3>
+            <p>Par téléphone ou via le formulaire de devis, avec quelques photos des dégâts si vous en avez.</p>
+          </div>
+        </li>
+        <li class="etape">
+          <span class="etape__num" aria-hidden="true"></span>
+          <div>
+            <h3>Nous évaluons les dégâts</h3>
+            <p>Le véhicule est examiné à l'atelier et l'étendue des réparations est établie avec vous.</p>
+          </div>
+        </li>
+        <li class="etape">
+          <span class="etape__num" aria-hidden="true"></span>
+          <div>
+            <h3>Nous prenons en charge la réparation et le suivi du dossier</h3>
+            <p>Les échanges avec votre assurance sont assurés jusqu'à la restitution du véhicule.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= PAIEMENT EN 3 FOIS ================= -->
+  <section class="section section--serre" aria-labelledby="titre-paiement">
+    <div class="conteneur">
+      <div class="paiement reveal">
+        <div class="paiement__cadence" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <h2 id="titre-paiement">Réglez vos travaux en 3 fois</h2>
+          <p>Une solution de paiement flexible est disponible pour certaines interventions. Les conditions sont communiquées avant le début des travaux.</p>
+        </div>
+        <a class="btn btn--noir" href="devis.html?demande=autre">Demander les conditions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= À PROPOS ================= -->
+  <section class="section" id="a-propos" aria-labelledby="titre-apropos">
+    <div class="conteneur apropos__grille">
+      <div class="reveal">
+        <span class="etiquette">L'atelier</span>
+        <h2 id="titre-apropos">Le soin du détail, à chaque étape</h2>
+        <p>Carrosserie Pro Dynamique prend en charge les réparations, l'entretien et la rénovation esthétique de votre véhicule à Corjolens, près de Fribourg. De la première évaluation aux dernières finitions, chaque intervention est réalisée avec précision et transparence.</p>
+        <ul class="engagements">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> Travail soigné</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> Conseils transparents</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> Prise en charge complète</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> Respect du véhicule</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> Solutions adaptées aux besoins du client</li>
+        </ul>
+        <p style="margin-top:28px">
+          <a class="lien-fleche" href="a-propos.html">En savoir plus sur l'atelier
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </p>
+      </div>
+
+      <div class="apropos__media reveal" data-delai="1">
+        <div class="diapo" data-diapo="atelier" aria-label="Photographies de l'atelier">
+          <div class="diapo__piste"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AVIS GOOGLE =================
+       ⚠️ Les textes affichés sont des RÉSUMÉS d'avis Google publiés.
+       À remplacer par les avis exacts ou par un flux dynamique :
+       voir assets/js/site-data.js (AVIS) -->
+  <section class="section section--gris" id="avis" aria-labelledby="titre-avis">
+    <div class="conteneur">
+      <div class="avis__entete reveal">
+        <div>
+          <span class="etiquette">Avis clients</span>
+          <h2 id="titre-avis" style="margin-bottom:0">Ce que disent les clients</h2>
+        </div>
+        <div class="note">
+          <span class="note__chiffre">4,9</span>
+          <div>
+            <div class="note__etoiles" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            </div>
+            <p class="note__detail">4,9 / 5 sur Google — 17 avis</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="diapo diapo--bande reveal" data-diapo="avis" aria-label="Avis de clients">
+        <div class="diapo__piste"></div>
+      </div>
+
+      <p style="margin-top:30px">
+        <a class="btn btn--contour" href="https://www.google.com/maps/place/?q=place_id:ChIJ9zVUpdhxjkcRb6w5noRrG_0" target="_blank" rel="noopener">Voir les avis Google</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= APPEL À L'ACTION ================= -->
+  <section class="section section--serre">
+    <div class="conteneur">
+      <div class="cta-final reveal">
+        <div>
+          <h2>Un devis pour votre véhicule ?</h2>
+          <p>Décrivez votre besoin en quelques lignes, ajoutez des photos si vous en avez : vous serez recontacté rapidement.</p>
+        </div>
+        <div class="groupe-btn">
+          <a class="btn btn--rouge" href="devis.html">Demander un devis</a>
+          <a class="btn btn--contour-clair" href="tel:+41783294849">078 329 48 49</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section--gris" id="contact" aria-labelledby="titre-contact">
+    <div class="conteneur contact__grille">
+      <div class="reveal">
+        <span class="etiquette">Nous trouver</span>
+        <h2 id="titre-contact">Carrosserie Pro Dynamique</h2>
+
+        <ul class="coordonnees">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <p class="titre-coord">Adresse</p>
+              <p class="valeur">La Maison Rouge 18<br>1754 Corjolens</p>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></svg>
+            <div>
+              <p class="titre-coord">Téléphone</p>
+              <p class="valeur"><a href="tel:+41783294849">078 329 48 49</a></p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="groupe-btn">
+          <a class="btn btn--rouge" href="tel:+41783294849">Appeler maintenant</a>
+          <a class="btn btn--contour" href="https://www.google.com/maps/dir/?api=1&amp;destination=Carrosserie+Pro+Dynamique+La+Maison+Rouge+18+1754+Corjolens" target="_blank" rel="noopener">Obtenir un itinéraire</a>
+        </div>
+      </div>
+
+      <div class="reveal" data-delai="1">
+        <!-- Carte OpenStreetMap : aucun cookie publicitaire, pas de clé d'API -->
+        <div class="carte">
+          <iframe title="Carte de situation — La Maison Rouge 18, 1754 Corjolens"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=7.0299%2C46.7834%2C7.0499%2C46.7914&amp;layer=mapnik&amp;marker=46.787374%2C7.039911"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <p style="margin-top:14px;font-size:.88rem;color:var(--texte-doux)">
+          Atelier situé à Corjolens, commune d'Avry — à quelques minutes de Fribourg et d'Avry-Centre.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================================================================
+     PIED DE PAGE — identique sur toutes les pages
+     =================================================================== -->
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div>
+        <div class="pied__marque">
+          <img src="assets/img/logo-carrosserie-pro-dynamique-128.webp" width="60" height="60" alt="Logo Carrosserie Pro Dynamique" loading="lazy">
+          <span class="marque__texte">
+            <span class="marque__nom" style="color:#fff">Carrosserie Pro <em style="color:var(--rouge);font-style:normal">Dynamique</em></span>
+            <span class="marque__baseline">Peinture &amp; mécanique</span>
+          </span>
+        </div>
+        <p>Carrosserie, peinture, covering, mécanique et rénovation automobile à Corjolens, commune d'Avry, près de Fribourg.</p>
+      </div>
+
+      <div>
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Prestations</h3>
+        <ul>
+          <li><a href="services.html#carrosserie">Réparation carrosserie</a></li>
+          <li><a href="services.html#peinture">Peinture automobile</a></li>
+          <li><a href="services.html#covering">Covering</a></li>
+          <li><a href="services.html#mecanique">Mécanique &amp; diagnostic</a></li>
+          <li><a href="services.html#expertise">Préparation expertise</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>La Maison Rouge 18<br>1754 Corjolens</li>
+          <li><a href="tel:+41783294849">078 329 48 49</a></li>
+          <li><a class="btn btn--rouge" href="devis.html" style="margin-top:10px">Demander un devis</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pied__bas">
+      <p>&copy; <span data-annee>2026</span> Carrosserie Pro Dynamique — Tous droits réservés</p>
+      <nav aria-label="Liens légaux">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="politique-confidentialite.html">Politique de confidentialité</a>
+        <a href="#" data-rouvrir-cookies>Gestion des cookies</a>
+      </nav>
+      <p class="pied__signature">Site réalisé par <a href="#">Darko Spasenov</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Barre fixe mobile -->
+<div class="barre-mobile">
+  <a class="btn btn--contour-clair" href="tel:+41783294849">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></svg>
+    Appeler
+  </a>
+  <a class="btn btn--rouge" href="devis.html">Demander un devis</a>
+</div>
+
+<!-- Bandeau cookies -->
+<div class="cookies" id="bandeau-cookies" role="dialog" aria-label="Gestion des cookies" hidden>
+  <p>Ce site n'utilise aucun cookie publicitaire ni traceur. Seule une préférence technique est enregistrée dans votre navigateur pour ne plus afficher ce message. <a href="politique-confidentialite.html">En savoir plus</a></p>
+  <div class="groupe-btn">
+    <button class="btn btn--rouge" type="button" data-cookies="accepte">J'ai compris</button>
+    <button class="btn btn--contour-clair" type="button" data-cookies="refuse">Refuser</button>
+  </div>
+</div>
+
+<script src="assets/js/site-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
